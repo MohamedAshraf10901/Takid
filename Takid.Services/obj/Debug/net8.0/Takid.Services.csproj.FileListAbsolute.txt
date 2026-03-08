@@ -1,0 +1,17 @@
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Services\bin\Debug\net8.0\Takid.Services.deps.json
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Services\bin\Debug\net8.0\Takid.Services.dll
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Services\bin\Debug\net8.0\Takid.Services.pdb
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Services\bin\Debug\net8.0\Takid.Core.dll
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Services\bin\Debug\net8.0\Takid.Repository.dll
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Services\bin\Debug\net8.0\Takid.Core.pdb
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Services\bin\Debug\net8.0\Takid.Repository.pdb
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Services\obj\Debug\net8.0\Takid.Services.csproj.AssemblyReference.cache
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Services\obj\Debug\net8.0\Takid.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Services\obj\Debug\net8.0\Takid.Services.AssemblyInfoInputs.cache
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Services\obj\Debug\net8.0\Takid.Services.AssemblyInfo.cs
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Services\obj\Debug\net8.0\Takid.Services.csproj.CoreCompileInputs.cache
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Services\obj\Debug\net8.0\Takid.Se.F7ADD266.Up2Date
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Services\obj\Debug\net8.0\Takid.Services.dll
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Services\obj\Debug\net8.0\refint\Takid.Services.dll
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Services\obj\Debug\net8.0\Takid.Services.pdb
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Services\obj\Debug\net8.0\ref\Takid.Services.dll

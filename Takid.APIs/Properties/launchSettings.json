@@ -1,0 +1,14 @@
+{
+  "profiles": {
+    "Takid.APIs": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": true,
+      "launchUrl": "swagger",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:60965;http://localhost:60966"
+    }
+  }
+}

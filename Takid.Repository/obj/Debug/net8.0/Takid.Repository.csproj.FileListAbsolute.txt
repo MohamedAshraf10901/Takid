@@ -1,0 +1,17 @@
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Repository\bin\Debug\net8.0\Takid.Repository.deps.json
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Repository\bin\Debug\net8.0\Takid.Repository.runtimeconfig.json
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Repository\bin\Debug\net8.0\Takid.Repository.dll
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Repository\bin\Debug\net8.0\Takid.Repository.pdb
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Repository\bin\Debug\net8.0\Takid.Core.dll
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Repository\bin\Debug\net8.0\Takid.Core.pdb
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Repository\obj\Debug\net8.0\Takid.Repository.csproj.AssemblyReference.cache
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Repository\obj\Debug\net8.0\Takid.Repository.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Repository\obj\Debug\net8.0\Takid.Repository.AssemblyInfoInputs.cache
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Repository\obj\Debug\net8.0\Takid.Repository.AssemblyInfo.cs
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Repository\obj\Debug\net8.0\Takid.Repository.csproj.CoreCompileInputs.cache
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Repository\obj\Debug\net8.0\Takid.Re.6FBA3E9E.Up2Date
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Repository\obj\Debug\net8.0\Takid.Repository.dll
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Repository\obj\Debug\net8.0\refint\Takid.Repository.dll
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Repository\obj\Debug\net8.0\Takid.Repository.pdb
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Repository\obj\Debug\net8.0\Takid.Repository.genruntimeconfig.cache
+C:\Users\Mohamed Ashraf\Downloads\Takid_Talabat_Style\Takid\Takid.Repository\obj\Debug\net8.0\ref\Takid.Repository.dll
